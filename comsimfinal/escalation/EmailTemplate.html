@@ -1,0 +1,54 @@
+<html>
+  <head>
+    <style>
+      table {
+        border-collapse: collapse;
+        width: 100%;
+        font-family: Arial, sans-serif;
+      }
+      th, td {
+        border: 1px solid black;
+        padding: 6px 8px;
+        text-align: left;
+      }
+      th {
+        background-color: #f2f2f2;
+      }
+      .customer-info {
+        font-weight: bold;
+        margin-bottom: 15px;
+      }
+    </style>
+  </head>
+  <body>
+    <h3>Wika Survey Report</h3>
+    <div class="customer-info">
+      Response ID: {id_response}<br/>
+      Contact Name: {CustomerName}<br/>
+      Client Name: {ClientName}<br/>
+      Sales ID: {SalesID}<br/>
+      Turnover Date: {TurnoverDate}
+    </div>
+    <table>
+      <thead>
+        <tr>
+          <th>S.No</th>
+          <th>Question</th>
+          <th>Rating</th>
+          <th>Response</th>
+        </tr>
+      </thead>
+      <tbody>
+        {Rows}
+      </tbody>
+    </table>
+    <p>Please log in to your SatisACTual account to see full details of the survey response.</p>
+    <p>You can navigate to the relevant page using the menu options Campaign Execution -> Low Rating Follow-Up.</p>
+    <p>Survey Team | ComSim Inc. | Phone: +1 203-336-3360</p>
+    <p>Address: 1200 Summer St Ste 101C, Stamford, CT, 06905-5541, USA</p>
+    <p>Email: surveys@ComSim.com | Site: www.comsim.com</p>
+  </body>
+</html>
+
+
+
